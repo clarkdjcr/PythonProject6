@@ -1,0 +1,18 @@
+{% extends 'fido/base.html' %}
+
+{% block title %}FIDO - Success{% endblock %}
+
+{% block content %}
+<div class="card">
+    <div class="header">
+        <h1 class="mb-0">Registration Successful!</h1>
+    </div>
+    <div class="card-body text-center">
+        <div class="alert alert-success" role="alert">
+            <h4 class="alert-heading">Thank you for joining FIDO!</h4>
+            <p>Your information has been successfully saved. We appreciate your commitment to reducing food waste.</p>
+        </div>
+        <a href="{% url 'participant_registration' %}" class="btn btn-success">Register Another Participant</a>
+    </div>
+</div>
+{% endblock %}

@@ -1,0 +1,20 @@
+# Django Framework
+Django==5.2.8
+
+# Database Adapters
+psycopg2-binary==2.9.10  # PostgreSQL adapter
+
+# Environment Variables
+python-decouple==3.8  # For managing environment variables
+
+# Data Export
+django-import-export==4.3.3  # For CSV/Excel export in admin
+
+# Phone Number Validation
+phonenumbers==8.13.54  # For international phone number validation
+
+# Development Dependencies
+django-debug-toolbar==4.4.6  # For debugging in development
+
+# Production Server
+gunicorn==23.0.0  # WSGI HTTP Server for production
